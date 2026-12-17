@@ -55,6 +55,7 @@
 
 concept:droog dc:identifier "be.vlaanderen.bodemenondergrond.data.id.concept.vochtgehaltetype.droog";
     a skos:Concept;
+    rdfs:seeAlso <https://publicaties.onroerenderfgoed.be/HAOE-29-BeschrijvenBodems/04_bodembeschrijving.html>;
     skos:definition "De grond is droog, er is weinig tot geen water aanwezig in de poriën. Bij het bevochtigen wordt de kleur donkerder, bij het open wrijven wordt de kleur bijna niet lichter"@nl;
     skos:inScheme conceptscheme:vochtgehaltetype;
     skos:notation "droog";
@@ -101,4 +102,4 @@ concept:zeervochtig dc:identifier "be.vlaanderen.bodemenondergrond.data.id.conce
 conceptscheme:vochtgehaltetype dc:identifier "be.vlaanderen.bodemenondergrond.data.id.conceptscheme.vochtgehaltetype";
     a skos:ConceptScheme;
     skos:hasTopConcept concept:droog, concept:verzadigd, concept:vochtig, concept:weinigvochtig, concept:zeervochtig;
-    skos:prefLabel "Conceptschema vochtgehalte"@nl.
+    skos:prefLabel "Codelijst vochtgehalte"@nl.

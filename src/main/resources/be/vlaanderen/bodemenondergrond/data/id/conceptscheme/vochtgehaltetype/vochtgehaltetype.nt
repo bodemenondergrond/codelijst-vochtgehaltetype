@@ -1,5 +1,6 @@
 <https://data.bodemenondergrond.vlaanderen.be/id/concept/vochtgehaltetype/droog> <http://purl.org/dc/elements/1.1/identifier> "be.vlaanderen.bodemenondergrond.data.id.concept.vochtgehaltetype.droog" .
 <https://data.bodemenondergrond.vlaanderen.be/id/concept/vochtgehaltetype/droog> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://data.bodemenondergrond.vlaanderen.be/id/concept/vochtgehaltetype/droog> <http://www.w3.org/2000/01/rdf-schema#seeAlso> <https://publicaties.onroerenderfgoed.be/HAOE-29-BeschrijvenBodems/04_bodembeschrijving.html> .
 <https://data.bodemenondergrond.vlaanderen.be/id/concept/vochtgehaltetype/droog> <http://www.w3.org/2004/02/skos/core#definition> "De grond is droog, er is weinig tot geen water aanwezig in de poriën. Bij het bevochtigen wordt de kleur donkerder, bij het open wrijven wordt de kleur bijna niet lichter"@nl .
 <https://data.bodemenondergrond.vlaanderen.be/id/concept/vochtgehaltetype/droog> <http://www.w3.org/2004/02/skos/core#inScheme> <https://data.bodemenondergrond.vlaanderen.be/id/conceptscheme/vochtgehaltetype> .
 <https://data.bodemenondergrond.vlaanderen.be/id/concept/vochtgehaltetype/droog> <http://www.w3.org/2004/02/skos/core#notation> "droog" .
@@ -55,4 +56,4 @@
 <https://data.bodemenondergrond.vlaanderen.be/id/conceptscheme/vochtgehaltetype> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <https://data.bodemenondergrond.vlaanderen.be/id/concept/vochtgehaltetype/vochtig> .
 <https://data.bodemenondergrond.vlaanderen.be/id/conceptscheme/vochtgehaltetype> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <https://data.bodemenondergrond.vlaanderen.be/id/concept/vochtgehaltetype/weinigvochtig> .
 <https://data.bodemenondergrond.vlaanderen.be/id/conceptscheme/vochtgehaltetype> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <https://data.bodemenondergrond.vlaanderen.be/id/concept/vochtgehaltetype/zeervochtig> .
-<https://data.bodemenondergrond.vlaanderen.be/id/conceptscheme/vochtgehaltetype> <http://www.w3.org/2004/02/skos/core#prefLabel> "Conceptschema vochtgehalte"@nl .
+<https://data.bodemenondergrond.vlaanderen.be/id/conceptscheme/vochtgehaltetype> <http://www.w3.org/2004/02/skos/core#prefLabel> "Codelijst vochtgehalte"@nl .
